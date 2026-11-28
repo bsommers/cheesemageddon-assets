@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-desert-sand-dune",
+  "type": "texture",
+  "name": "sand_dune",
+  "description": "Poly Haven PBR set \"aerial_sand\" (1k jpg: color, normal, roughness), biome desert",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "desert",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "sand_dune_color.jpg",
+      "sha256": "d5195c44aec087d2a30d3ca3a3fa3458a1898986e0572e9a8043f8245598557a",
+      "bytes": 490916
+    },
+    {
+      "path": "sand_dune_normal.jpg",
+      "sha256": "cba74d670a681dfcdd72db72afbcb9879c7ec9f5854adae24cac8da2c432ad99",
+      "bytes": 665488
+    },
+    {
+      "path": "sand_dune_rough.jpg",
+      "sha256": "7cccecb1d8d35a5404e1006688e3bd2b6675abe3c95ff26312a872a41d792897",
+      "bytes": 205159
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "7cd1d05986e8ca3617296006127ef87254ff837ffff072feb4ad985d9f85aeb7",
+      "bytes": 17602
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/aerial_sand",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "07ae74a83cfd917b66ae6ea02d1d1d50c9dd94e103ecfa9203f754b0c4c90c48",
+  "preview": "preview.jpg"
+}

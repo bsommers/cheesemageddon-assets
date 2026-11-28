@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-bunker-grated-metal",
+  "type": "texture",
+  "name": "grated_metal",
+  "description": "Poly Haven PBR set \"metal_grate_rusty\" (1k jpg: color, normal, roughness), biome bunker",
+  "version": "1.0.0",
+  "tags": [
+    "bunker",
+    "cheesemageddon",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "grated_metal_color.jpg",
+      "sha256": "dc24176c7cdc8f526611fca206e852179b5fe2be157eea8a180ddd8985347df8",
+      "bytes": 929481
+    },
+    {
+      "path": "grated_metal_normal.jpg",
+      "sha256": "3bb15a5408a33b6291a7d6ded358c1426d4d3d166bd0ff43c14c4102e1638483",
+      "bytes": 878053
+    },
+    {
+      "path": "grated_metal_rough.jpg",
+      "sha256": "5784f8e8e8d309382b343b17344ec7a9902ec84b737a6be5f9a4b36195715a8b",
+      "bytes": 847824
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "9073b956ce24fdbbba7f5fd610c2f9da10346333d35c53fc61b083f5eb69175c",
+      "bytes": 13454
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/metal_grate_rusty",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "43254092878e4a20a67f8dccaa7cab26bed3e5cb5002246c1ec16ab0635c0ad0",
+  "preview": "preview.jpg"
+}

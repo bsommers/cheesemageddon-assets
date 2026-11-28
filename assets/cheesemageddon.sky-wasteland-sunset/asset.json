@@ -1,0 +1,29 @@
+{
+  "id": "cheesemageddon.sky-wasteland-sunset",
+  "type": "hdri",
+  "name": "wasteland_sunset",
+  "description": "Poly Haven HDRI \"aarfontein_dusk\" (1k, Radiance .hdr)",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "hdr",
+    "poly-haven",
+    "sky"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "wasteland_sunset.hdr",
+      "sha256": "934313b7ab01271542d51c6ed501d43f2c7b6f342e5e84dc5fbfb7b017b5a519",
+      "bytes": 1597055
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/aarfontein_dusk",
+    "note": "Downloaded from Poly Haven (CC0), unmodified"
+  },
+  "format": "hdr",
+  "hash": "ae4b5630825d01f1e9c73a8f267f12842c2e3c8b0ceef0ad493e92df1eaf0ca7",
+  "preview": "preview.png"
+}

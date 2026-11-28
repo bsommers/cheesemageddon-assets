@@ -1,0 +1,69 @@
+{
+  "id": "cheesemageddon.fatniss-colberdeen",
+  "type": "model",
+  "name": "fatniss_colberdeen",
+  "description": "Fatniss Colberdeen (archer cat) (glTF binary)",
+  "version": "1.0.0",
+  "tags": [
+    "3d",
+    "character",
+    "cheesemageddon",
+    "glb"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "fatniss_colberdeen.glb",
+      "sha256": "89739ab3b88c6eec8e4c8617463a5ccaaf4eb0f4e9f355dc2e5560afa55aa132",
+      "bytes": 1161300
+    },
+    {
+      "path": "views/3q.png",
+      "sha256": "c19a21e087ce6500009f65398c5f1a9b28f573b93dafdfafaa5b9d2ab4c84859",
+      "bytes": 681576
+    },
+    {
+      "path": "views/bow.png",
+      "sha256": "05d4c536447d7e95f0390b0d5165e4ad1e25dcb658bf0b127dba58966827ce02",
+      "bytes": 702335
+    },
+    {
+      "path": "views/front.png",
+      "sha256": "8ba519fa065b9c387388fb7355dbe8216f4a3dbac66311d56b2da1b59fa3a6a2",
+      "bytes": 671767
+    },
+    {
+      "path": "views/run_16.png",
+      "sha256": "e7b75f899a78e42b9b910a89efcecbbb8c8754ba79472f27051d00059ab4e508",
+      "bytes": 676284
+    },
+    {
+      "path": "views/run_4.png",
+      "sha256": "c278c16ed90339d4c61a5a186f5165402268aac29164072be96d7c66955a3f58",
+      "bytes": 685521
+    },
+    {
+      "path": "views/shoot_17.png",
+      "sha256": "057d64525bb9fd4ea71212fd7415a0e6d2e01d63b3962b3a3822b1455dd2dc24",
+      "bytes": 683986
+    },
+    {
+      "path": "views/shoot_19.png",
+      "sha256": "e238dd367409bf36803053da44621d730c59bed05ada2386ceadd44aabef78fb",
+      "bytes": 683874
+    },
+    {
+      "path": "views/side.png",
+      "sha256": "493e3cf32b3e8628066b40f9078c93f3603245abcfd3318ee236b6b1d9bfee95",
+      "bytes": 676112
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "note": "Original work by the Cheesemageddon team"
+  },
+  "format": "glb",
+  "hash": "c331ff8638524406eadf95d464a584e8adfad069ed441d7e0e9e305d22db4398",
+  "preview": "views/3q.png"
+}

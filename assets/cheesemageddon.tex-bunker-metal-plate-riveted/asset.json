@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-bunker-metal-plate-riveted",
+  "type": "texture",
+  "name": "metal_plate_riveted",
+  "description": "Poly Haven PBR set \"metal_plate\" (1k jpg: color, normal, roughness), biome bunker",
+  "version": "1.0.0",
+  "tags": [
+    "bunker",
+    "cheesemageddon",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "metal_plate_riveted_color.jpg",
+      "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5",
+      "bytes": 692234
+    },
+    {
+      "path": "metal_plate_riveted_normal.jpg",
+      "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b",
+      "bytes": 770307
+    },
+    {
+      "path": "metal_plate_riveted_rough.jpg",
+      "sha256": "756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1",
+      "bytes": 775206
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "185458e10b1985ba81f86dc82a6125c01e2b8fd5f822d16e5b5ee04684c43972",
+      "bytes": 12371
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/metal_plate",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "d14dae7dc0b9346cdfa3babf6e30a627c9a4d5e3e3cddbee748c3ccee6faf231",
+  "preview": "preview.jpg"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-city-metal-panel-facade",
+  "type": "texture",
+  "name": "metal_panel_facade",
+  "description": "Poly Haven PBR set \"corrugated_iron\" (1k jpg: color, normal, roughness), biome city",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "city",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "metal_panel_facade_color.jpg",
+      "sha256": "7f3649dd0d056a55a910146f09b1d5298370696a90f511a255fb4c5715bb4b58",
+      "bytes": 719557
+    },
+    {
+      "path": "metal_panel_facade_normal.jpg",
+      "sha256": "e98b839ae681ba929eb80f07348c70d0731b48239abe69268effab18420cd271",
+      "bytes": 755185
+    },
+    {
+      "path": "metal_panel_facade_rough.jpg",
+      "sha256": "1addcfc0210fc101f9f12c8e4dbd7a7d2642a5ef76699a8a485f00b5476af357",
+      "bytes": 455677
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "ce986074be023460dc33176a3ad6da8e5343011d7c32ecfb268f0fe26f809d7d",
+      "bytes": 8278
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/corrugated_iron",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "6faf2987c09eea5bb8c0d2acdd4015f7fae025ce1fe7708847bb9511152a0e38",
+  "preview": "preview.jpg"
+}

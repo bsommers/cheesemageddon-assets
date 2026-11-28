@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-city-sidewalk-paving",
+  "type": "texture",
+  "name": "sidewalk_paving",
+  "description": "Poly Haven PBR set \"concrete_pavers\" (1k jpg: color, normal, roughness), biome city",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "city",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "sidewalk_paving_color.jpg",
+      "sha256": "eea1fb8b498154754f4961ce0792092ef56cadc3d210becbb0dc3bf6c96c261d",
+      "bytes": 757968
+    },
+    {
+      "path": "sidewalk_paving_normal.jpg",
+      "sha256": "761c8332b4b53ab06931adf83f5f8f4fa5b7559a1a8267bc7ef865f890b17894",
+      "bytes": 918300
+    },
+    {
+      "path": "sidewalk_paving_rough.jpg",
+      "sha256": "27fb26837b95523b4ff8d663745466005ac6ae9797e6f5ced1192eaebf6c1469",
+      "bytes": 324326
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "0271bf21c9da772a8b97f413354e7ce732141ff2e2fd2778681dbb15bd3b15e7",
+      "bytes": 11947
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/concrete_pavers",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "34d15d35addfdfa2ed05297c61f5096d4737cd0df8cf002eea22b058ffbd15b8",
+  "preview": "preview.jpg"
+}

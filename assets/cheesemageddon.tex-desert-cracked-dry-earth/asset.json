@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-desert-cracked-dry-earth",
+  "type": "texture",
+  "name": "cracked_dry_earth",
+  "description": "Poly Haven PBR set \"brown_mud_dry\" (1k jpg: color, normal, roughness), biome desert",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "desert",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "cracked_dry_earth_color.jpg",
+      "sha256": "a56281b644de614787340f3db45e28d2f72ec32fc19a442f99002bae0ab11398",
+      "bytes": 920456
+    },
+    {
+      "path": "cracked_dry_earth_normal.jpg",
+      "sha256": "4dd82ecb3e810d4de49d34c7d6cc30152129434a58b3bd786bc9952bc8874877",
+      "bytes": 1539092
+    },
+    {
+      "path": "cracked_dry_earth_rough.jpg",
+      "sha256": "31fb99629f533924b1150a7dac8d9432de85450bb45cda5033e3eb723f8dda04",
+      "bytes": 390385
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "b4563be81b8172656a8f0ff0049a98cf781d3a23b1d0092929a268b7b7d2eb09",
+      "bytes": 24829
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/brown_mud_dry",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "71d32de18587596a535ad97caefc6efb3fed436e1bdc2ee4229229321937cd7c",
+  "preview": "preview.jpg"
+}

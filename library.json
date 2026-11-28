@@ -1,0 +1,11 @@
+{
+  "$schema": "tools/library/schemas/library.schema.json",
+  "assetTypes": ["model", "texture", "hdri", "sfx", "song"],
+  "authors": ["Cheesemageddon team"],
+  "description": "Cheesemageddon game assets: GLB character models, Poly Haven PBR texture sets and HDRI skies, and procedural sfx/ambience/music.",
+  "formatVersion": 1,
+  "license": "CC0-1.0",
+  "name": "cheesemageddon-assets",
+  "tags": ["cheesemageddon", "3d"],
+  "version": "0.1.0"
+}

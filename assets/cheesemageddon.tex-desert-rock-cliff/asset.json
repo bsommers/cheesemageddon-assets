@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-desert-rock-cliff",
+  "type": "texture",
+  "name": "rock_cliff",
+  "description": "Poly Haven PBR set \"cliff_side\" (1k jpg: color, normal, roughness), biome desert",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "desert",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "rock_cliff_color.jpg",
+      "sha256": "5c6858541108fc34e5726ecf4d8d942d6301155c489e7341619260f2909570c5",
+      "bytes": 859756
+    },
+    {
+      "path": "rock_cliff_normal.jpg",
+      "sha256": "28583860810a7d6d8ffddeaaff463408fc580338fd5a92c67b058207e75375a3",
+      "bytes": 1007837
+    },
+    {
+      "path": "rock_cliff_rough.jpg",
+      "sha256": "9d62079c5fc52d1a0dc659d2ad7f807e489dea18b5cb1a130bcea276fdc9f550",
+      "bytes": 422579
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "7a5303f5a8060a73c7f32c88146fea686a7d4a2cbba3fe671ad9998e89ce704e",
+      "bytes": 13605
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/cliff_side",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "cf6f833508a047287f6c65d584acc0aa934e8ecc9dd1a2fa3536684ec75b969b",
+  "preview": "preview.jpg"
+}

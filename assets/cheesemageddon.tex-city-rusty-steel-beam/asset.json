@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-city-rusty-steel-beam",
+  "type": "texture",
+  "name": "rusty_steel_beam",
+  "description": "Poly Haven PBR set \"rusty_metal\" (1k jpg: color, normal, roughness), biome city",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "city",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "rusty_steel_beam_color.jpg",
+      "sha256": "b532f22a08a9c36b5adf785373e213cd635a2d3769cb61196bbf5404cce7cd43",
+      "bytes": 577389
+    },
+    {
+      "path": "rusty_steel_beam_normal.jpg",
+      "sha256": "cf7c8d72c7b5e1923321762d47f91d59b5233cb5b3c456823c54a2403109ff6a",
+      "bytes": 420984
+    },
+    {
+      "path": "rusty_steel_beam_rough.jpg",
+      "sha256": "a1b382605b896f2ef591e58527747d3ea7f3f73b8c24d3cdd934dcd4111edfe7",
+      "bytes": 214991
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "cc993d192f92aeb1098914501bdd1eaec496dc7d21311843bf8bb9252f1f3ec0",
+      "bytes": 14014
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/rusty_metal",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "7718115299bb393ae775d130ca3ccf02421cb2e20d0f8c156745ea60ef921396",
+  "preview": "preview.jpg"
+}

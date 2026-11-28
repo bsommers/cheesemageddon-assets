@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-bunker-concrete-wall",
+  "type": "texture",
+  "name": "concrete_wall",
+  "description": "Poly Haven PBR set \"concrete_wall_001\" (1k jpg: color, normal, roughness), biome bunker",
+  "version": "1.0.0",
+  "tags": [
+    "bunker",
+    "cheesemageddon",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "concrete_wall_color.jpg",
+      "sha256": "c3c936da86d57997d9fc4022371c3798c8d438aeecb8f41546104da6d3947c02",
+      "bytes": 79320
+    },
+    {
+      "path": "concrete_wall_normal.jpg",
+      "sha256": "6f10711d123c8dff26375555196eae9e16d874c137acdacd44d1ba90168b6d46",
+      "bytes": 179270
+    },
+    {
+      "path": "concrete_wall_rough.jpg",
+      "sha256": "d0964c690a8de99fb4f6657e0d3474eea9f9f293d080f4e5c871a55857d9448b",
+      "bytes": 156479
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "b1d392ed213009bcc95284098864ace9722e96591146672c52f59221d5c0cb8f",
+      "bytes": 3671
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/concrete_wall_001",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "0abb45267762f0731e9a2b80bdcfada02824c49d8ba0ca354a0d985da62688cb",
+  "preview": "preview.jpg"
+}

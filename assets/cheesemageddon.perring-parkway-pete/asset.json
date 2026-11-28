@@ -1,0 +1,28 @@
+{
+  "id": "cheesemageddon.perring-parkway-pete",
+  "type": "model",
+  "name": "perring_parkway_pete",
+  "description": "Perring Parkway Pete (glTF binary)",
+  "version": "1.0.0",
+  "tags": [
+    "3d",
+    "character",
+    "cheesemageddon",
+    "glb"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "perring_parkway_pete.glb",
+      "sha256": "c3aca7e0f3e03011b4a0af60c7aae5e07e03fc5bb1b6522b33badfc4108271af",
+      "bytes": 45316540
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "note": "Original work by the Cheesemageddon team"
+  },
+  "format": "glb",
+  "hash": "0c712b4d7cfbdd8562c117ca9ffb6a834b4588741b11961f81aec56a9c594109"
+}

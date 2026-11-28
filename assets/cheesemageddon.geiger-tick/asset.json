@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.geiger-tick",
+  "type": "sfx",
+  "name": "geiger_tick",
+  "description": "geiger tick (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "geiger_tick.wav",
+      "sha256": "cdfb9ad0a7d2f3e0484108427f24a19e96e03873fe8792b041fe2186a1f3377f",
+      "bytes": 2690
+    },
+    {
+      "path": "preview.png",
+      "sha256": "477aeb04d268c2eaa7d526a36bafc7b768a4287d4b2c52ec3b29f1b2860bc4bc",
+      "bytes": 817
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 0.03,
+  "hash": "e163dba57cca4ca9e90941371fec324c3f002808da7eb7f1bff380870b2874aa",
+  "preview": "preview.png"
+}

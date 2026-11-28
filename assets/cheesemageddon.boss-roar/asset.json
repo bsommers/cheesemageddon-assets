@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.boss-roar",
+  "type": "sfx",
+  "name": "boss_roar",
+  "description": "boss roar (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "boss_roar.wav",
+      "sha256": "3bc67bbeff37e2cd8f1d5bb3c5c948ebaf9b2e8fc11fffe8ec98f669ac88c9b3",
+      "bytes": 167624
+    },
+    {
+      "path": "preview.png",
+      "sha256": "b9478913c06ed17df7e24d56953929e00399591e0904247356cbef7d75ed6eea",
+      "bytes": 1057
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 1.9,
+  "hash": "e8bf4f9ebcce689fd8978e76b81332ddccf08bda725d1380a935d4e74d3af172",
+  "preview": "preview.png"
+}

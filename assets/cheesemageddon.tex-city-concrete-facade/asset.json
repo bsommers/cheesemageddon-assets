@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-city-concrete-facade",
+  "type": "texture",
+  "name": "concrete_facade",
+  "description": "Poly Haven PBR set \"concrete_tile_facade\" (1k jpg: color, normal, roughness), biome city",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "city",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "concrete_facade_color.jpg",
+      "sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd",
+      "bytes": 625160
+    },
+    {
+      "path": "concrete_facade_normal.jpg",
+      "sha256": "a11ac18036dac0a5a548552a3d859ddec778d4f1eb82e051b5169379125fd987",
+      "bytes": 936569
+    },
+    {
+      "path": "concrete_facade_rough.jpg",
+      "sha256": "4b59a6267c5301b61ad9c4498a9a09eaced6d448f1e503164f8b9cbf2408a62e",
+      "bytes": 336419
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "2e2058017ff32b2ddf2ff612410c5a131c115b9e29e407a50e847ac90c51970b",
+      "bytes": 3367
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/concrete_tile_facade",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "78348d0b8f443113643644b2629dff111a238b64273bc8ce85423e884d86dc2d",
+  "preview": "preview.jpg"
+}

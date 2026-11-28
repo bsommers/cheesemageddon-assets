@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-desert-asphalt-cracked",
+  "type": "texture",
+  "name": "asphalt_cracked",
+  "description": "Poly Haven PBR set \"asphalt_04\" (1k jpg: color, normal, roughness), biome desert",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "desert",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "asphalt_cracked_color.jpg",
+      "sha256": "837a78bb1e94864c221f847c85480484e953a9ee958772481dd2c501e18def2e",
+      "bytes": 880083
+    },
+    {
+      "path": "asphalt_cracked_normal.jpg",
+      "sha256": "18b91c2a6d83a8fbaa8d7fe84e80a66bd6451e4ec2774a09bf4429498c8f3912",
+      "bytes": 986045
+    },
+    {
+      "path": "asphalt_cracked_rough.jpg",
+      "sha256": "0e91a8117a8ec8c89e210dcd680186e66058b92028e89a858cc2fbde4bbfe6da",
+      "bytes": 483458
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "553674a41cd9bf529e92cb7cefa6d2221b320ba1b3c3771f75c33b7090772535",
+      "bytes": 9672
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/asphalt_04",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "39c3ab9f141b0899a9a780c1dca43147d2b542ced2cec697815fa6167162ca3d",
+  "preview": "preview.jpg"
+}

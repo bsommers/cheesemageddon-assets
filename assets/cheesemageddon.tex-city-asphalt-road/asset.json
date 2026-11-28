@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-city-asphalt-road",
+  "type": "texture",
+  "name": "asphalt_road",
+  "description": "Poly Haven PBR set \"asphalt_01\" (1k jpg: color, normal, roughness), biome city",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "city",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "asphalt_road_color.jpg",
+      "sha256": "99b6f6bdfbd09279f3f550ac9593336df541aa2319537566eeb3e737d8512010",
+      "bytes": 739513
+    },
+    {
+      "path": "asphalt_road_normal.jpg",
+      "sha256": "b745fd20cfb775ae907786ff0ffe200cedf73f3a6ef4e60c637b85b08e0a4f9a",
+      "bytes": 1237059
+    },
+    {
+      "path": "asphalt_road_rough.jpg",
+      "sha256": "147891957807bb03cc565c9daa8a16a4af7713449a0f475c638f78f833ad0646",
+      "bytes": 344964
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "68117df56904751164587f6a1d7a75ab856c9eb79b1dffb754403c45644c58bf",
+      "bytes": 5756
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/asphalt_01",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "cb69c659ba1788c5b1e01525eb819b88d67412f8adef9c49096ae61d3a6c60a2",
+  "preview": "preview.jpg"
+}

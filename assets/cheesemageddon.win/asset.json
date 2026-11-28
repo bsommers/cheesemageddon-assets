@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.win",
+  "type": "sfx",
+  "name": "win",
+  "description": "win (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "win.wav",
+      "sha256": "b4dc152e4954efb163a257eb5e65359c281c11506ca93d05370577246164a4b3",
+      "bytes": 330794
+    },
+    {
+      "path": "preview.png",
+      "sha256": "f327c8423707756b31eba22ab49c1e337616222356b9033ea96a0371417f84d2",
+      "bytes": 607
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 3.75,
+  "hash": "63d02ae4a09e04a6c91ac83778c1aaa860495816d5e518e5f1459d8dcf5944f1",
+  "preview": "preview.png"
+}

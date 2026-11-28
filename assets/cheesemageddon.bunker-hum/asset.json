@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.bunker-hum",
+  "type": "sfx",
+  "name": "bunker_hum",
+  "description": "bunker hum (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "bunker_hum.wav",
+      "sha256": "91a13a5e09ec48d7e61006d2f20a7ac234fa8b093f501d1a9547c815fea3fb53",
+      "bytes": 1058444
+    },
+    {
+      "path": "preview.png",
+      "sha256": "1f727700b4e105c759b8cfdad41d3f8fb5319dfd21a250d1866308f6532f9fe4",
+      "bytes": 751
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 12.0,
+  "hash": "ca5f7599bf50084764775922cd5da20191d3f9e07a442df28c3d4eb9d2770381",
+  "preview": "preview.png"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cheesemageddon.super-colby",
+  "type": "model",
+  "name": "super_colby",
+  "description": "Super Colby, player cat hero (glTF binary)",
+  "version": "1.0.0",
+  "tags": [
+    "3d",
+    "character",
+    "cheesemageddon",
+    "glb"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "super_colby.glb",
+      "sha256": "6b821628d2e1272684db9b8e42d02cf363ad836d4498b0b89490c9735980d8cb",
+      "bytes": 28339028
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "note": "Original work by the Cheesemageddon team"
+  },
+  "format": "glb",
+  "hash": "ebb1b58b0109db5cc02218c7537967c33d38460c40fca7aa7459fd4a5a918284"
+}

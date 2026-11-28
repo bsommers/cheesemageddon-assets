@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.wind-desert",
+  "type": "sfx",
+  "name": "wind_desert",
+  "description": "wind desert (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "wind_desert.wav",
+      "sha256": "23fc102e5aece7ae2e823fffb8d8d1c2b0abe250a8547f2419033dae3fdf9e2a",
+      "bytes": 1058444
+    },
+    {
+      "path": "preview.png",
+      "sha256": "1892e846e7b25286365acf2e608498d11832ad5e324d11d95e112650741ea8ba",
+      "bytes": 476
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 12.0,
+  "hash": "971dcd7878cf2b7561d170d98090f6a18f8687198f66b714b18aabeb2082aef1",
+  "preview": "preview.png"
+}

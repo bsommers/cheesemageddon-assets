@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-bunker-tile-floor-dirty",
+  "type": "texture",
+  "name": "tile_floor_dirty",
+  "description": "Poly Haven PBR set \"brown_floor_tiles\" (1k jpg: color, normal, roughness), biome bunker",
+  "version": "1.0.0",
+  "tags": [
+    "bunker",
+    "cheesemageddon",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "tile_floor_dirty_color.jpg",
+      "sha256": "64a5e4af8521883fb82a2e17971f785bfedcbb55bc14fa2d339bc806cbea61b6",
+      "bytes": 842317
+    },
+    {
+      "path": "tile_floor_dirty_normal.jpg",
+      "sha256": "d492f802a76c6335dfbed96a1089c88c0143783d19bd9a660cae36b9967f1f4d",
+      "bytes": 410710
+    },
+    {
+      "path": "tile_floor_dirty_rough.jpg",
+      "sha256": "5824c9c38c8c863b6ce8d58b114c43a33bf7e789020bb55567f526692ace65a0",
+      "bytes": 658053
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "fe415871ad6af1818a37e9e237008669e24356b013e5820d0a87bed3eb9c851c",
+      "bytes": 9713
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/brown_floor_tiles",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "b2efb0ad745c37481d646e272274e1df4919e5dbf8113ae0152f9f3744cebc1e",
+  "preview": "preview.jpg"
+}

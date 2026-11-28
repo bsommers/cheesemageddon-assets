@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.music",
+  "type": "song",
+  "name": "music",
+  "description": "music (music loop, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "music.wav",
+      "sha256": "3c697d636ed619b9ac24c69fa572e5c7d455e136c5c5920914b515933dc00bb0",
+      "bytes": 2646044
+    },
+    {
+      "path": "preview.png",
+      "sha256": "64d65068b4063e3a8e50476926dbbee74754fbead93823eabaf6e17a8c71052f",
+      "bytes": 802
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 30.0,
+  "hash": "b9ca4833147f88f70ad4abda563dbd5c86ff7667d5087031d4886d8934080dc5",
+  "preview": "preview.png"
+}

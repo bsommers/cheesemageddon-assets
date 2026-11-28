@@ -1,0 +1,801 @@
+{
+  "assets": [
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 168681,
+      "description": "boss roar (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.boss-roar/asset.json",
+      "duration": 1.9,
+      "format": "wav",
+      "hash": "e8bf4f9ebcce689fd8978e76b81332ddccf08bda725d1380a935d4e74d3af172",
+      "id": "cheesemageddon.boss-roar",
+      "license": "CC0-1.0",
+      "name": "boss_roar",
+      "preview": "assets/cheesemageddon.boss-roar/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 1059195,
+      "description": "bunker hum (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.bunker-hum/asset.json",
+      "duration": 12,
+      "format": "wav",
+      "hash": "ca5f7599bf50084764775922cd5da20191d3f9e07a442df28c3d4eb9d2770381",
+      "id": "cheesemageddon.bunker-hum",
+      "license": "CC0-1.0",
+      "name": "bunker_hum",
+      "preview": "assets/cheesemageddon.bunker-hum/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 1059003,
+      "description": "city wind (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.city-wind/asset.json",
+      "duration": 12,
+      "format": "wav",
+      "hash": "07fbc8ef57295aa86f236052f7422c9bd7bb0f514bbb06318bf86b532c5f6dda",
+      "id": "cheesemageddon.city-wind",
+      "license": "CC0-1.0",
+      "name": "city_wind",
+      "preview": "assets/cheesemageddon.city-wind/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 6622755,
+      "description": "Fatniss Colberdeen (archer cat) (glTF binary)",
+      "descriptor": "assets/cheesemageddon.fatniss-colberdeen/asset.json",
+      "format": "glb",
+      "hash": "c331ff8638524406eadf95d464a584e8adfad069ed441d7e0e9e305d22db4398",
+      "id": "cheesemageddon.fatniss-colberdeen",
+      "license": "CC0-1.0",
+      "name": "fatniss_colberdeen",
+      "preview": "assets/cheesemageddon.fatniss-colberdeen/views/3q.png",
+      "tags": [
+        "3d",
+        "character",
+        "cheesemageddon",
+        "glb"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 3507,
+      "description": "geiger tick (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.geiger-tick/asset.json",
+      "duration": 0.03,
+      "format": "wav",
+      "hash": "e163dba57cca4ca9e90941371fec324c3f002808da7eb7f1bff380870b2874aa",
+      "id": "cheesemageddon.geiger-tick",
+      "license": "CC0-1.0",
+      "name": "geiger_tick",
+      "preview": "assets/cheesemageddon.geiger-tick/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 13539,
+      "description": "hit (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.hit/asset.json",
+      "duration": 0.14,
+      "format": "wav",
+      "hash": "138ac6b51f24b212263f58af893c6517220bf644f52e8f2d33e68bae94ccb69b",
+      "id": "cheesemageddon.hit",
+      "license": "CC0-1.0",
+      "name": "hit",
+      "preview": "assets/cheesemageddon.hit/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 34752,
+      "description": "hurt (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.hurt/asset.json",
+      "duration": 0.38,
+      "format": "wav",
+      "hash": "70ff00cb0de6e1d88255f407b10b8b996b18ef5604617df0cc248bb7162611db",
+      "id": "cheesemageddon.hurt",
+      "license": "CC0-1.0",
+      "name": "hurt",
+      "preview": "assets/cheesemageddon.hurt/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 3874672,
+      "description": "Jesse (glTF binary)",
+      "descriptor": "assets/cheesemageddon.jesse/asset.json",
+      "format": "glb",
+      "hash": "2c7d3e95a1f8d2f05206b68e95d4723a53694a6f1cc6681ef25a7716bc5b7a80",
+      "id": "cheesemageddon.jesse",
+      "license": "CC0-1.0",
+      "name": "jesse",
+      "tags": [
+        "3d",
+        "character",
+        "cheesemageddon",
+        "glb"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 2646846,
+      "description": "music (music loop, WAV)",
+      "descriptor": "assets/cheesemageddon.music/asset.json",
+      "duration": 30,
+      "format": "wav",
+      "hash": "b9ca4833147f88f70ad4abda563dbd5c86ff7667d5087031d4886d8934080dc5",
+      "id": "cheesemageddon.music",
+      "license": "CC0-1.0",
+      "name": "music",
+      "preview": "assets/cheesemageddon.music/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "song",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 45316540,
+      "description": "Perring Parkway Pete (glTF binary)",
+      "descriptor": "assets/cheesemageddon.perring-parkway-pete/asset.json",
+      "format": "glb",
+      "hash": "0c712b4d7cfbdd8562c117ca9ffb6a834b4588741b11961f81aec56a9c594109",
+      "id": "cheesemageddon.perring-parkway-pete",
+      "license": "CC0-1.0",
+      "name": "perring_parkway_pete",
+      "tags": [
+        "3d",
+        "character",
+        "cheesemageddon",
+        "glb"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 49407,
+      "description": "pickup (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.pickup/asset.json",
+      "duration": 0.55,
+      "format": "wav",
+      "hash": "0fa42979aaff1ede5f1da734e2169d15886d78a4f45745be1f4d34fd4c7e0674",
+      "id": "cheesemageddon.pickup",
+      "license": "CC0-1.0",
+      "name": "pickup",
+      "preview": "assets/cheesemageddon.pickup/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 18440,
+      "description": "rat squeak (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.rat-squeak/asset.json",
+      "duration": 0.2,
+      "format": "wav",
+      "hash": "eb6fc307aae020d13d8710ab6e7ed0f3d12c27127dadb1cd343f45f2f1323677",
+      "id": "cheesemageddon.rat-squeak",
+      "license": "CC0-1.0",
+      "name": "rat_squeak",
+      "preview": "assets/cheesemageddon.rat-squeak/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 150732,
+      "description": "rescue (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.rescue/asset.json",
+      "duration": 1.7,
+      "format": "wav",
+      "hash": "df3469b41242c4cb6f1c5afabfed70eacfb55a95f1fa4ed8536aeaefa6ee6cd4",
+      "id": "cheesemageddon.rescue",
+      "license": "CC0-1.0",
+      "name": "rescue",
+      "preview": "assets/cheesemageddon.rescue/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 25383,
+      "description": "shot (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.shot/asset.json",
+      "duration": 0.28,
+      "format": "wav",
+      "hash": "f01f98f1b5c31702622f764befd381336ba3478596dc06a6e84cb8837a429e7f",
+      "id": "cheesemageddon.shot",
+      "license": "CC0-1.0",
+      "name": "shot",
+      "preview": "assets/cheesemageddon.shot/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1718216,
+      "description": "Poly Haven HDRI \"abandoned_garage\" (1k, Radiance .hdr)",
+      "descriptor": "assets/cheesemageddon.sky-dim-indoor/asset.json",
+      "format": "hdr",
+      "hash": "fa3f7f9aec890b176c001e29051db73caa767cb7ab45f0416409d9e6ce84d70c",
+      "id": "cheesemageddon.sky-dim-indoor",
+      "license": "CC0-1.0",
+      "name": "dim_indoor",
+      "preview": "assets/cheesemageddon.sky-dim-indoor/preview.png",
+      "tags": [
+        "cheesemageddon",
+        "hdr",
+        "poly-haven",
+        "sky"
+      ],
+      "type": "hdri",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1662646,
+      "description": "Poly Haven HDRI \"abandoned_slipway\" (1k, Radiance .hdr)",
+      "descriptor": "assets/cheesemageddon.sky-overcast-city/asset.json",
+      "format": "hdr",
+      "hash": "40b4641942246a7734c4e4b223d6c096bf5afb156f5ddcabb2be84690f891eb2",
+      "id": "cheesemageddon.sky-overcast-city",
+      "license": "CC0-1.0",
+      "name": "overcast_city",
+      "preview": "assets/cheesemageddon.sky-overcast-city/preview.png",
+      "tags": [
+        "cheesemageddon",
+        "hdr",
+        "poly-haven",
+        "sky"
+      ],
+      "type": "hdri",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1597055,
+      "description": "Poly Haven HDRI \"aarfontein_dusk\" (1k, Radiance .hdr)",
+      "descriptor": "assets/cheesemageddon.sky-wasteland-sunset/asset.json",
+      "format": "hdr",
+      "hash": "ae4b5630825d01f1e9c73a8f267f12842c2e3c8b0ceef0ad493e92df1eaf0ca7",
+      "id": "cheesemageddon.sky-wasteland-sunset",
+      "license": "CC0-1.0",
+      "name": "wasteland_sunset",
+      "preview": "assets/cheesemageddon.sky-wasteland-sunset/preview.png",
+      "tags": [
+        "cheesemageddon",
+        "hdr",
+        "poly-haven",
+        "sky"
+      ],
+      "type": "hdri",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 28339028,
+      "description": "Super Colby, player cat hero (glTF binary)",
+      "descriptor": "assets/cheesemageddon.super-colby/asset.json",
+      "format": "glb",
+      "hash": "ebb1b58b0109db5cc02218c7537967c33d38460c40fca7aa7459fd4a5a918284",
+      "id": "cheesemageddon.super-colby",
+      "license": "CC0-1.0",
+      "name": "super_colby",
+      "tags": [
+        "3d",
+        "character",
+        "cheesemageddon",
+        "glb"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1305354,
+      "description": "Poly Haven PBR set \"concrete_floor_02\" (1k jpg: color, normal, roughness), biome bunker",
+      "descriptor": "assets/cheesemageddon.tex-bunker-concrete-floor/asset.json",
+      "format": "jpg-pbr",
+      "hash": "209e19973388513cc695d49fb5975b5a6b096f02a98a7a8281e72b7a4d3e9235",
+      "id": "cheesemageddon.tex-bunker-concrete-floor",
+      "license": "CC0-1.0",
+      "name": "concrete_floor",
+      "preview": "assets/cheesemageddon.tex-bunker-concrete-floor/preview.jpg",
+      "tags": [
+        "bunker",
+        "cheesemageddon",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 418740,
+      "description": "Poly Haven PBR set \"concrete_wall_001\" (1k jpg: color, normal, roughness), biome bunker",
+      "descriptor": "assets/cheesemageddon.tex-bunker-concrete-wall/asset.json",
+      "format": "jpg-pbr",
+      "hash": "0abb45267762f0731e9a2b80bdcfada02824c49d8ba0ca354a0d985da62688cb",
+      "id": "cheesemageddon.tex-bunker-concrete-wall",
+      "license": "CC0-1.0",
+      "name": "concrete_wall",
+      "preview": "assets/cheesemageddon.tex-bunker-concrete-wall/preview.jpg",
+      "tags": [
+        "bunker",
+        "cheesemageddon",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2668812,
+      "description": "Poly Haven PBR set \"metal_grate_rusty\" (1k jpg: color, normal, roughness), biome bunker",
+      "descriptor": "assets/cheesemageddon.tex-bunker-grated-metal/asset.json",
+      "format": "jpg-pbr",
+      "hash": "43254092878e4a20a67f8dccaa7cab26bed3e5cb5002246c1ec16ab0635c0ad0",
+      "id": "cheesemageddon.tex-bunker-grated-metal",
+      "license": "CC0-1.0",
+      "name": "grated_metal",
+      "preview": "assets/cheesemageddon.tex-bunker-grated-metal/preview.jpg",
+      "tags": [
+        "bunker",
+        "cheesemageddon",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2250118,
+      "description": "Poly Haven PBR set \"metal_plate\" (1k jpg: color, normal, roughness), biome bunker",
+      "descriptor": "assets/cheesemageddon.tex-bunker-metal-plate-riveted/asset.json",
+      "format": "jpg-pbr",
+      "hash": "d14dae7dc0b9346cdfa3babf6e30a627c9a4d5e3e3cddbee748c3ccee6faf231",
+      "id": "cheesemageddon.tex-bunker-metal-plate-riveted",
+      "license": "CC0-1.0",
+      "name": "metal_plate_riveted",
+      "preview": "assets/cheesemageddon.tex-bunker-metal-plate-riveted/preview.jpg",
+      "tags": [
+        "bunker",
+        "cheesemageddon",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1127829,
+      "description": "Poly Haven PBR set \"rusty_metal_02\" (1k jpg: color, normal, roughness), biome bunker",
+      "descriptor": "assets/cheesemageddon.tex-bunker-rusty-pipe/asset.json",
+      "format": "jpg-pbr",
+      "hash": "955742660f9dae3f1bcb86108f337070520fe147437d2958657a1a1bdb252a41",
+      "id": "cheesemageddon.tex-bunker-rusty-pipe",
+      "license": "CC0-1.0",
+      "name": "rusty_pipe",
+      "preview": "assets/cheesemageddon.tex-bunker-rusty-pipe/preview.jpg",
+      "tags": [
+        "bunker",
+        "cheesemageddon",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1920793,
+      "description": "Poly Haven PBR set \"brown_floor_tiles\" (1k jpg: color, normal, roughness), biome bunker",
+      "descriptor": "assets/cheesemageddon.tex-bunker-tile-floor-dirty/asset.json",
+      "format": "jpg-pbr",
+      "hash": "b2efb0ad745c37481d646e272274e1df4919e5dbf8113ae0152f9f3744cebc1e",
+      "id": "cheesemageddon.tex-bunker-tile-floor-dirty",
+      "license": "CC0-1.0",
+      "name": "tile_floor_dirty",
+      "preview": "assets/cheesemageddon.tex-bunker-tile-floor-dirty/preview.jpg",
+      "tags": [
+        "bunker",
+        "cheesemageddon",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2327292,
+      "description": "Poly Haven PBR set \"asphalt_01\" (1k jpg: color, normal, roughness), biome city",
+      "descriptor": "assets/cheesemageddon.tex-city-asphalt-road/asset.json",
+      "format": "jpg-pbr",
+      "hash": "cb69c659ba1788c5b1e01525eb819b88d67412f8adef9c49096ae61d3a6c60a2",
+      "id": "cheesemageddon.tex-city-asphalt-road",
+      "license": "CC0-1.0",
+      "name": "asphalt_road",
+      "preview": "assets/cheesemageddon.tex-city-asphalt-road/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "city",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2060686,
+      "description": "Poly Haven PBR set \"brick_wall_10\" (1k jpg: color, normal, roughness), biome city",
+      "descriptor": "assets/cheesemageddon.tex-city-brick-wall/asset.json",
+      "format": "jpg-pbr",
+      "hash": "f86029dae5bf8c8b285558924149d05396f9f06de40d5bf350062b207663324b",
+      "id": "cheesemageddon.tex-city-brick-wall",
+      "license": "CC0-1.0",
+      "name": "brick_wall",
+      "preview": "assets/cheesemageddon.tex-city-brick-wall/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "city",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1901515,
+      "description": "Poly Haven PBR set \"concrete_tile_facade\" (1k jpg: color, normal, roughness), biome city",
+      "descriptor": "assets/cheesemageddon.tex-city-concrete-facade/asset.json",
+      "format": "jpg-pbr",
+      "hash": "78348d0b8f443113643644b2629dff111a238b64273bc8ce85423e884d86dc2d",
+      "id": "cheesemageddon.tex-city-concrete-facade",
+      "license": "CC0-1.0",
+      "name": "concrete_facade",
+      "preview": "assets/cheesemageddon.tex-city-concrete-facade/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "city",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1938697,
+      "description": "Poly Haven PBR set \"corrugated_iron\" (1k jpg: color, normal, roughness), biome city",
+      "descriptor": "assets/cheesemageddon.tex-city-metal-panel-facade/asset.json",
+      "format": "jpg-pbr",
+      "hash": "6faf2987c09eea5bb8c0d2acdd4015f7fae025ce1fe7708847bb9511152a0e38",
+      "id": "cheesemageddon.tex-city-metal-panel-facade",
+      "license": "CC0-1.0",
+      "name": "metal_panel_facade",
+      "preview": "assets/cheesemageddon.tex-city-metal-panel-facade/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "city",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1227378,
+      "description": "Poly Haven PBR set \"rusty_metal\" (1k jpg: color, normal, roughness), biome city",
+      "descriptor": "assets/cheesemageddon.tex-city-rusty-steel-beam/asset.json",
+      "format": "jpg-pbr",
+      "hash": "7718115299bb393ae775d130ca3ccf02421cb2e20d0f8c156745ea60ef921396",
+      "id": "cheesemageddon.tex-city-rusty-steel-beam",
+      "license": "CC0-1.0",
+      "name": "rusty_steel_beam",
+      "preview": "assets/cheesemageddon.tex-city-rusty-steel-beam/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "city",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2012541,
+      "description": "Poly Haven PBR set \"concrete_pavers\" (1k jpg: color, normal, roughness), biome city",
+      "descriptor": "assets/cheesemageddon.tex-city-sidewalk-paving/asset.json",
+      "format": "jpg-pbr",
+      "hash": "34d15d35addfdfa2ed05297c61f5096d4737cd0df8cf002eea22b058ffbd15b8",
+      "id": "cheesemageddon.tex-city-sidewalk-paving",
+      "license": "CC0-1.0",
+      "name": "sidewalk_paving",
+      "preview": "assets/cheesemageddon.tex-city-sidewalk-paving/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "city",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2359258,
+      "description": "Poly Haven PBR set \"asphalt_04\" (1k jpg: color, normal, roughness), biome desert",
+      "descriptor": "assets/cheesemageddon.tex-desert-asphalt-cracked/asset.json",
+      "format": "jpg-pbr",
+      "hash": "39c3ab9f141b0899a9a780c1dca43147d2b542ced2cec697815fa6167162ca3d",
+      "id": "cheesemageddon.tex-desert-asphalt-cracked",
+      "license": "CC0-1.0",
+      "name": "asphalt_cracked",
+      "preview": "assets/cheesemageddon.tex-desert-asphalt-cracked/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "desert",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2874762,
+      "description": "Poly Haven PBR set \"brown_mud_dry\" (1k jpg: color, normal, roughness), biome desert",
+      "descriptor": "assets/cheesemageddon.tex-desert-cracked-dry-earth/asset.json",
+      "format": "jpg-pbr",
+      "hash": "71d32de18587596a535ad97caefc6efb3fed436e1bdc2ee4229229321937cd7c",
+      "id": "cheesemageddon.tex-desert-cracked-dry-earth",
+      "license": "CC0-1.0",
+      "name": "cracked_dry_earth",
+      "preview": "assets/cheesemageddon.tex-desert-cracked-dry-earth/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "desert",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 2303777,
+      "description": "Poly Haven PBR set \"cliff_side\" (1k jpg: color, normal, roughness), biome desert",
+      "descriptor": "assets/cheesemageddon.tex-desert-rock-cliff/asset.json",
+      "format": "jpg-pbr",
+      "hash": "cf6f833508a047287f6c65d584acc0aa934e8ecc9dd1a2fa3536684ec75b969b",
+      "id": "cheesemageddon.tex-desert-rock-cliff",
+      "license": "CC0-1.0",
+      "name": "rock_cliff",
+      "preview": "assets/cheesemageddon.tex-desert-rock-cliff/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "desert",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1938697,
+      "description": "Poly Haven PBR set \"corrugated_iron\" (1k jpg: color, normal, roughness), biome desert",
+      "descriptor": "assets/cheesemageddon.tex-desert-rusted-corrugated-metal/asset.json",
+      "format": "jpg-pbr",
+      "hash": "6ca4f31aeb673f1d2b9f1d2c83ed2d9fbfcc0b90e7a3ba6a897274a5d5c4e25c",
+      "id": "cheesemageddon.tex-desert-rusted-corrugated-metal",
+      "license": "CC0-1.0",
+      "name": "rusted_corrugated_metal",
+      "preview": "assets/cheesemageddon.tex-desert-rusted-corrugated-metal/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "desert",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1227378,
+      "description": "Poly Haven PBR set \"rusty_metal\" (1k jpg: color, normal, roughness), biome desert",
+      "descriptor": "assets/cheesemageddon.tex-desert-rusty-car-body-metal/asset.json",
+      "format": "jpg-pbr",
+      "hash": "8a2e097839f348e7825fc6297aff4afe046c2e13b01df7806127638ad9274b6c",
+      "id": "cheesemageddon.tex-desert-rusty-car-body-metal",
+      "license": "CC0-1.0",
+      "name": "rusty_car_body_metal",
+      "preview": "assets/cheesemageddon.tex-desert-rusty-car-body-metal/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "desert",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Poly Haven",
+      "bytes": 1379165,
+      "description": "Poly Haven PBR set \"aerial_sand\" (1k jpg: color, normal, roughness), biome desert",
+      "descriptor": "assets/cheesemageddon.tex-desert-sand-dune/asset.json",
+      "format": "jpg-pbr",
+      "hash": "07ae74a83cfd917b66ae6ea02d1d1d50c9dd94e103ecfa9203f754b0c4c90c48",
+      "id": "cheesemageddon.tex-desert-sand-dune",
+      "license": "CC0-1.0",
+      "name": "sand_dune",
+      "preview": "assets/cheesemageddon.tex-desert-sand-dune/preview.jpg",
+      "tags": [
+        "cheesemageddon",
+        "desert",
+        "pbr",
+        "poly-haven",
+        "tileable"
+      ],
+      "type": "texture",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 331401,
+      "description": "win (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.win/asset.json",
+      "duration": 3.75,
+      "format": "wav",
+      "hash": "63d02ae4a09e04a6c91ac83778c1aaa860495816d5e518e5f1459d8dcf5944f1",
+      "id": "cheesemageddon.win",
+      "license": "CC0-1.0",
+      "name": "win",
+      "preview": "assets/cheesemageddon.win/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Cheesemageddon team",
+      "bytes": 1058920,
+      "description": "wind desert (sound effect/ambience, WAV)",
+      "descriptor": "assets/cheesemageddon.wind-desert/asset.json",
+      "duration": 12,
+      "format": "wav",
+      "hash": "971dcd7878cf2b7561d170d98090f6a18f8687198f66b714b18aabeb2082aef1",
+      "id": "cheesemageddon.wind-desert",
+      "license": "CC0-1.0",
+      "name": "wind_desert",
+      "preview": "assets/cheesemageddon.wind-desert/preview.png",
+      "tags": [
+        "audio",
+        "cheesemageddon",
+        "wav"
+      ],
+      "type": "sfx",
+      "version": "1.0.0"
+    }
+  ],
+  "counts": {
+    "byType": {
+      "hdri": 3,
+      "model": 4,
+      "sfx": 12,
+      "song": 1,
+      "texture": 18
+    },
+    "total": 38
+  },
+  "formatVersion": 1,
+  "library": {
+    "description": "Cheesemageddon game assets: GLB character models, Poly Haven PBR texture sets and HDRI skies, and procedural sfx/ambience/music.",
+    "hash": "b485ae2700b6f1865be98bc7d176b719a9862a0e93c72a32034b1e58529615b2",
+    "license": "CC0-1.0",
+    "name": "cheesemageddon-assets",
+    "tags": [
+      "3d",
+      "cheesemageddon"
+    ],
+    "version": "0.1.0"
+  }
+}

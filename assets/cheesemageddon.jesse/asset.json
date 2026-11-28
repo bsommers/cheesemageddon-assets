@@ -1,0 +1,28 @@
+{
+  "id": "cheesemageddon.jesse",
+  "type": "model",
+  "name": "jesse",
+  "description": "Jesse (glTF binary)",
+  "version": "1.0.0",
+  "tags": [
+    "3d",
+    "character",
+    "cheesemageddon",
+    "glb"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "jesse.glb",
+      "sha256": "64b39486239718ec6bf712eb08c00018ac79dbc8a83c16e197f3df212b6f045e",
+      "bytes": 3874672
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "note": "Original work by the Cheesemageddon team"
+  },
+  "format": "glb",
+  "hash": "2c7d3e95a1f8d2f05206b68e95d4723a53694a6f1cc6681ef25a7716bc5b7a80"
+}

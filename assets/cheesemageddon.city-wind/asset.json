@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.city-wind",
+  "type": "sfx",
+  "name": "city_wind",
+  "description": "city wind (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "city_wind.wav",
+      "sha256": "eda829d8c55b0fd3c9ece497ef473d753496002971a9960d02691dc5a2030ede",
+      "bytes": 1058444
+    },
+    {
+      "path": "preview.png",
+      "sha256": "e9d36da5cdd09413056b2aa27dd580c3cc7104494f46f6f952ff426cfc992eb8",
+      "bytes": 559
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 12.0,
+  "hash": "07fbc8ef57295aa86f236052f7422c9bd7bb0f514bbb06318bf86b532c5f6dda",
+  "preview": "preview.png"
+}

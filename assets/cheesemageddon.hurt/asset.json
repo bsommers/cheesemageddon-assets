@@ -1,0 +1,34 @@
+{
+  "id": "cheesemageddon.hurt",
+  "type": "sfx",
+  "name": "hurt",
+  "description": "hurt (sound effect/ambience, WAV)",
+  "version": "1.0.0",
+  "tags": [
+    "audio",
+    "cheesemageddon",
+    "wav"
+  ],
+  "license": "CC0-1.0",
+  "author": "Cheesemageddon team",
+  "files": [
+    {
+      "path": "hurt.wav",
+      "sha256": "f84a464ccf7173887442b3fc029b180e60ee486fd1427fb1eb12d555c8c5880c",
+      "bytes": 33560
+    },
+    {
+      "path": "preview.png",
+      "sha256": "8bbb96d069be5dc293cf19b72ce1f1f3a2115fea774bcfdc23c7bcd18dd9bf00",
+      "bytes": 1192
+    }
+  ],
+  "provenance": {
+    "game": "cheesemageddon",
+    "generator": "tools/gen_audio.py (procedural)"
+  },
+  "format": "wav",
+  "duration": 0.38,
+  "hash": "70ff00cb0de6e1d88255f407b10b8b996b18ef5604617df0cc248bb7162611db",
+  "preview": "preview.png"
+}

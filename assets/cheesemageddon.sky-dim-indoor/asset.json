@@ -1,0 +1,29 @@
+{
+  "id": "cheesemageddon.sky-dim-indoor",
+  "type": "hdri",
+  "name": "dim_indoor",
+  "description": "Poly Haven HDRI \"abandoned_garage\" (1k, Radiance .hdr)",
+  "version": "1.0.0",
+  "tags": [
+    "cheesemageddon",
+    "hdr",
+    "poly-haven",
+    "sky"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "dim_indoor.hdr",
+      "sha256": "ed3fb1003d981d4737299e38894f2ed50a585f265e664057cf3572618e6e96c7",
+      "bytes": 1718216
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/abandoned_garage",
+    "note": "Downloaded from Poly Haven (CC0), unmodified"
+  },
+  "format": "hdr",
+  "hash": "fa3f7f9aec890b176c001e29051db73caa767cb7ab45f0416409d9e6ce84d70c",
+  "preview": "preview.png"
+}

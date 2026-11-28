@@ -1,0 +1,45 @@
+{
+  "id": "cheesemageddon.tex-bunker-rusty-pipe",
+  "type": "texture",
+  "name": "rusty_pipe",
+  "description": "Poly Haven PBR set \"rusty_metal_02\" (1k jpg: color, normal, roughness), biome bunker",
+  "version": "1.0.0",
+  "tags": [
+    "bunker",
+    "cheesemageddon",
+    "pbr",
+    "poly-haven",
+    "tileable"
+  ],
+  "license": "CC0-1.0",
+  "author": "Poly Haven",
+  "files": [
+    {
+      "path": "rusty_pipe_color.jpg",
+      "sha256": "adaf094391518b6afe787a123942110aa88ef521c844f970b124420f5ed5d3d9",
+      "bytes": 564932
+    },
+    {
+      "path": "rusty_pipe_normal.jpg",
+      "sha256": "995197a62cac6fbb000e6e6591a3330a3b77ef069c4ac58f505b586b9bdbd97b",
+      "bytes": 403156
+    },
+    {
+      "path": "rusty_pipe_rough.jpg",
+      "sha256": "178deb5896232f0498555676e55a3be1d6d197e2211d8d17cb8386a868bfd54a",
+      "bytes": 135023
+    },
+    {
+      "path": "preview.jpg",
+      "sha256": "5a7b1cacc03bf59655d9938ed65d970016a085992addd87bddf32cbde2b8347e",
+      "bytes": 24718
+    }
+  ],
+  "provenance": {
+    "source": "https://polyhaven.com/a/rusty_metal_02",
+    "note": "Downloaded from Poly Haven (CC0), unmodified; preview.jpg is a 256px crop of the color map"
+  },
+  "format": "jpg-pbr",
+  "hash": "955742660f9dae3f1bcb86108f337070520fe147437d2958657a1a1bdb252a41",
+  "preview": "preview.jpg"
+}
